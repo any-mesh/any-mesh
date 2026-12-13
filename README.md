@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I am Animesh (He/Him). I am currently a student pursuing BTech in Computer Science and Engineering with Artificial Intelligence and Machine Learning. I am a tech enthusiast who is exploring and learning AR/VR development.
+I am Animesh (He/Him). I am currently a student pursuing BTech in Computer Science and Engineering with Artificial Intelligence and Machine Learning. I am a tech enthusiast who is exploring and learning App development.
 
 [![@anymesh's Holopin board](https://holopin.me/anymesh)](https://holopin.io/@anymesh)
 
