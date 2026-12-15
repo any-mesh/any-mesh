@@ -8,7 +8,7 @@ Flutter developer roles to build reliable, user-focused mobile products.
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://instagram.com/just.animesh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="just.animesh" height="30" width="40" /></a>
+<a href="https://www.instagram.com/anyymesh/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="just.animesh" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
