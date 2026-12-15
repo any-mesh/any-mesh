@@ -1,6 +1,8 @@
 ### Hi there 👋
 
-I am Animesh (He/Him). I am currently a student pursuing BTech in Computer Science and Engineering with Artificial Intelligence and Machine Learning. I am a tech enthusiast who is exploring and learning App development.
+Android Developer with 1+ year of experience at a fintech company, building biometric device SDKs, authentication
+flows and Jetpack Compose screens in Kotlin and Java on a 45-module production app. Seeking Android and
+Flutter developer roles to build reliable, user-focused mobile products.
 
 [![@anymesh's Holopin board](https://holopin.me/anymesh)](https://holopin.io/@anymesh)
 
